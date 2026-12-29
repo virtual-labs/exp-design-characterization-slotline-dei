@@ -326,17 +326,5 @@ The units are H/m and F/m, respectively. The corresponding totals over a length 
 
 These effective parameters reproduce the characteristic impedance and phase velocity at the chosen frequency. The displayed three-section LC circuit is a qualitative distributed-line illustration, not an exact electrically long lumped network or a broadband equivalent circuit. The numerical results use the distributed transmission-line relations.
 
-### 10. Interpretation and limitations
 
-The simulator allows students to investigate how the slot width and substrate parameters affect the characteristic impedance and propagation, and how the load and electrical length affect the input impedance and standing waves.
 
-The primary design quantities are evaluated at the design frequency. Reflection, input impedance, standing-wave and equivalent-circuit summary values are evaluated at the arithmetic center of the frequency sweep. The sweep results use the propagation parameters at each respective frequency.
-
-The model assumes a uniform, lossless slotline with a fundamental guided mode. It does not include radiation, conductor or dielectric losses, higher-mode excitation, or a full-wave solution for electric and magnetic fields. The empirical fit and its branch boundary are used as implemented; independent verification against primary coefficients, measurements and full-wave results remains partial. Extrapolated estimates and the qualitative field illustrations should be interpreted accordingly.
-
-### References
-
-1. S. B. Cohn, “Slot Line on a Dielectric Substrate,” *IEEE Transactions on Microwave Theory and Techniques*, vol. 17, no. 10, 1969. [DOI: 10.1109/TMTT.1969.1127058](https://doi.org/10.1109/TMTT.1969.1127058).
-2. R. Garg and K. C. Gupta, “Expressions for Wavelength and Impedance of a Slotline,” *IEEE Transactions on Microwave Theory and Techniques*, vol. 24, no. 8, p. 532, 1976. [DOI: 10.1109/TMTT.1976.1128905](https://doi.org/10.1109/TMTT.1976.1128905).
-3. D. M. Pozar, *Microwave Engineering*, 4th ed., Wiley.
-4. A. Das and S. K. Das, *Microwave Engineering*, 3rd ed., section 3.8.3.
