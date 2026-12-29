@@ -1,6 +1,6 @@
 ## Procedure
 
-1. Open the **Design and Characterization of Slotline** simulation. Review **Concept**, expand **Formulas, fitted ranges and references**, and read **Why 50 Ω?**. Select **Design and Simulation**.
+1. Click the **Concept** tab to review the structure, key concepts, and model limitations. Read the explanation of impedance matching in **Why 50 Ω?**, then select **Design & Simulation**.
 
 2. In **Design Parameters**, click **Reset** and keep **Design · target Z₀** selected. Set the design frequency to 3 GHz, target impedance to 50 Ω, dielectric constant (εᵣ) to 9.8, substrate height (h) to 1.27 mm and physical length (L) to 30 mm. Select the 75 Ω load with zero reactance. Keep the frequency sweep at 2.5–3.5 GHz with 201 points.
 
